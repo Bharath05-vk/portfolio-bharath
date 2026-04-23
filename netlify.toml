@@ -1,0 +1,13 @@
+# Netlify configuration for simple static site deploy
+
+[build]
+  # publish the repository root (adjust if your built files live in a subfolder)
+  publish = "."
+  # no build command for plain HTML/CSS/JS site
+  command = ""
+
+# Uncomment the redirect below if you convert this to a single-page app (SPA)
+# [[redirects]]
+#   from = "/*"
+#   to = "/index.html"
+#   status = 200
