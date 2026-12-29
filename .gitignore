@@ -1,0 +1,9 @@
+# Local Netlify folder
+.netlify
+
+# Local editor/tool folders
+.vscode/
+.qodo/
+
+# Duplicate unreferenced raw recording
+assets/20260424-0833-15.4332734.mp4
